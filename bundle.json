@@ -1,0 +1,70 @@
+{
+  "name": "Suite Bundle",
+  "bundle": "1.0.0",
+  "peerProtocol": 6,
+  "platform": "linux-x86_64",
+  "components": [
+    {
+      "id": "suite-control",
+      "name": "Suite Control + Suite Channel Plus",
+      "repo": "../suite-control",
+      "url": "https://github.com/tylorismusic-commits/suite-control.git",
+      "ref": "1dae8d2",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        { "src": "build/lv2/suite.lv2", "dst": "suite.lv2" }
+      ],
+      "clap": [
+        "build/clap/SuiteControl.clap",
+        "build/clap/SuiteControl.resources",
+        "build/clap/SuiteChannelPlus.clap",
+        "build/clap/SuiteChannelPlus.resources"
+      ]
+    },
+    {
+      "id": "comp-suite",
+      "name": "Comp Suite",
+      "repo": "../comp-suite",
+      "url": "https://github.com/tylorismusic-commits/comp-suite.git",
+      "ref": "04748c2",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        { "src": "build/lv2/comp-suite.lv2", "dst": "comp-suite.lv2" }
+      ],
+      "clap": [
+        "build/clap/CompSuite.clap",
+        "build/clap/CompSuite.resources"
+      ]
+    },
+    {
+      "id": "space-suite",
+      "name": "Space Suite",
+      "repo": "../space-suite",
+      "url": "https://github.com/tylorismusic-commits/space-suite.git",
+      "ref": "2545b49",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        { "src": "build/lv2/space-suite.lv2", "dst": "space-suite.lv2" }
+      ],
+      "clap": [
+        "build/clap/SpaceSuite.clap",
+        "build/clap/SpaceSuite.resources"
+      ]
+    },
+    {
+      "id": "common-sense-eq",
+      "name": "Common Sense EQ",
+      "repo": "../common-sense-eq",
+      "url": "https://github.com/tylorismusic-commits/common-sense-eq.git",
+      "ref": "84a43e7",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        { "src": "build/lv2/common-sense-eq.lv2", "dst": "common-sense-eq.lv2" }
+      ],
+      "clap": [
+        "build/clap/CommonSenseEQ.clap",
+        "build/clap/CommonSenseEQ.resources"
+      ]
+    }
+  ]
+}

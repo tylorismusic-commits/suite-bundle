@@ -1,0 +1,24 @@
+Suite Bundle — third-party notices
+==================================
+
+The Suite plug-ins (Suite Control, Suite Channel Plus, Comp Suite, Space Suite,
+Common Sense EQ) are licensed GPL-3.0-or-later.  The full licence text is in
+LICENSES/GPL-3.0.txt, and the corresponding source is listed in SOURCE.txt and
+distributed with this bundle.
+
+Bundled components and their licences:
+
+- Cairo — LGPL-2.1 or MPL-1.1.  The plug-ins link the system Cairo dynamically;
+  Cairo itself is not included in this bundle.
+- FreeType — FreeType License (FTL).
+  Portions of this software are copyright © The FreeType Project
+  (https://www.freetype.org).  All rights reserved.
+- Jost font — SIL Open Font License 1.1.  The font and its licence (OFL.txt)
+  ship inside each plug-in's resources; the licence is also in
+  LICENSES/OFL-1.1-Jost.txt.
+- CLAP headers — MIT.  Used at build time only; not redistributed.
+- LV2 headers — ISC.  Used at build time only; not redistributed.
+- X11 — MIT.  Linked dynamically from the system.
+
+No DRM, telemetry or licence server is included.  Buying the bundle supports
+the work; the source remains free under the GPL.
