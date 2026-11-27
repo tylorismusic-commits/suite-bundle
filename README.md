@@ -4,6 +4,8 @@ The whole Suite for Linux, in one installer: **Suite Control**, **Suite
 Channel Plus**, **Comp Suite**, **Space Suite** and **Common Sense EQ** —
 matching versions, tested together.
 
+![Suite Control in action](docs/suite-control.png)
+
 The plug-ins are GPL-3.0-or-later.  This bundle is a convenience build: the
 source and individual builds are available at
 <https://github.com/tylorismusic-commits>.
