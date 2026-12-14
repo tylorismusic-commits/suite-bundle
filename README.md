@@ -13,7 +13,7 @@ source and individual builds are available at
 ## Install
 
 ```sh
-tar xzf suite-bundle-1.0.0-linux-x86_64.tar.gz
+tar xzf suite-bundle-1.1.0-linux-x86_64.tar.gz
 cd suite-bundle-1.0.0
 ./install.sh              # ~/.lv2 and ~/.clap
 ./install.sh --system     # /usr/local/lib/{lv2,clap} (sudo)
@@ -77,5 +77,5 @@ After a peer protocol change, rebuild all five.
 
 GPL-3.0-or-later.  See `LICENSES/`, `NOTICE` and `SOURCE.txt`.  The complete
 corresponding source for the binaries in this bundle is the accompanying
-`suite-bundle-1.0.0-source.tar.gz`, also available from the repositories at the
+`suite-bundle-1.1.0-source.tar.gz`, also available from the repositories at the
 commits listed in `manifest.json`.  There is no DRM, activation or telemetry.

@@ -31,9 +31,9 @@ work and saves you the build, version-matching and packaging.
 
 ### What you get
 
-- `suite-bundle-1.0.0-linux-x86_64.tar.gz` — installer + all five plug-ins
+- `suite-bundle-1.1.0-linux-x86_64.tar.gz` — installer + all five plug-ins
   (LV2 and CLAP) + licences.
-- `suite-bundle-1.0.0-source.tar.gz` — complete corresponding source.
+- `suite-bundle-1.1.0-source.tar.gz` — complete corresponding source.
 
 ### Requirements
 
@@ -45,7 +45,7 @@ work and saves you the build, version-matching and packaging.
 ### Install
 
 ```sh
-tar xzf suite-bundle-1.0.0-linux-x86_64.tar.gz
+tar xzf suite-bundle-1.1.0-linux-x86_64.tar.gz
 cd suite-bundle-1.0.0
 ./install.sh
 ```

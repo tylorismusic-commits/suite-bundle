@@ -1,6 +1,6 @@
 {
   "name": "Suite Bundle",
-  "bundle": "1.0.0",
+  "bundle": "1.1.0",
   "peerProtocol": 6,
   "platform": "linux-x86_64",
   "components": [
@@ -9,10 +9,13 @@
       "name": "Suite Control + Suite Channel Plus",
       "repo": "../suite-control",
       "url": "https://github.com/tylorismusic-commits/suite-control.git",
-      "ref": "1dae8d2",
+      "ref": "a7dd6847a56f081612267daa9dd70dacaf845bed",
       "license": "GPL-3.0-or-later",
       "lv2": [
-        { "src": "build/lv2/suite.lv2", "dst": "suite.lv2" }
+        {
+          "src": "build/lv2/suite.lv2",
+          "dst": "suite.lv2"
+        }
       ],
       "clap": [
         "build/clap/SuiteControl.clap",
@@ -26,10 +29,13 @@
       "name": "Comp Suite",
       "repo": "../comp-suite",
       "url": "https://github.com/tylorismusic-commits/comp-suite.git",
-      "ref": "04748c2",
+      "ref": "0ba7616181a2958face42a6a0c789c90afe0ad0f",
       "license": "GPL-3.0-or-later",
       "lv2": [
-        { "src": "build/lv2/comp-suite.lv2", "dst": "comp-suite.lv2" }
+        {
+          "src": "build/lv2/comp-suite.lv2",
+          "dst": "comp-suite.lv2"
+        }
       ],
       "clap": [
         "build/clap/CompSuite.clap",
@@ -41,10 +47,13 @@
       "name": "Space Suite",
       "repo": "../space-suite",
       "url": "https://github.com/tylorismusic-commits/space-suite.git",
-      "ref": "2545b49",
+      "ref": "2545b49c839ddf211c3b8bc67e444cb541e0593d",
       "license": "GPL-3.0-or-later",
       "lv2": [
-        { "src": "build/lv2/space-suite.lv2", "dst": "space-suite.lv2" }
+        {
+          "src": "build/lv2/space-suite.lv2",
+          "dst": "space-suite.lv2"
+        }
       ],
       "clap": [
         "build/clap/SpaceSuite.clap",
@@ -56,10 +65,13 @@
       "name": "Common Sense EQ",
       "repo": "../common-sense-eq",
       "url": "https://github.com/tylorismusic-commits/common-sense-eq.git",
-      "ref": "84a43e7",
+      "ref": "70f24f3f74d35c6786fffdcc70db8055fbb9d942",
       "license": "GPL-3.0-or-later",
       "lv2": [
-        { "src": "build/lv2/common-sense-eq.lv2", "dst": "common-sense-eq.lv2" }
+        {
+          "src": "build/lv2/common-sense-eq.lv2",
+          "dst": "common-sense-eq.lv2"
+        }
       ],
       "clap": [
         "build/clap/CommonSenseEQ.clap",
