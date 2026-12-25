@@ -85,7 +85,7 @@
       "name": "EQ Suite",
       "repo": "../eq-suite",
       "url": "https://github.com/tylorismusic-commits/eq-suite.git",
-      "ref": "0ca8916be5d5a7e7b144f54c8926cddfe1993f2a",
+      "ref": "947b1878726a6089aec044cecdff73db811e4e9c",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
