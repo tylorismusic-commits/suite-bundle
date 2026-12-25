@@ -1,25 +1,13 @@
-# Release checklist — 1.0.0
+# Release checklist
 
-1. Confirm every component is committed and clean; update `ref` in
-   `bundle.json` if any component moved since the last build.
-2. `./build-linux.sh` — runs all five test suites, stages `dist/`, builds the
-   installer and source tarballs, and smoke-tests install/verify/uninstall in a
-   temporary HOME.
-3. Check `dist/SHA256SUMS`; attach both tarballs to the Gumroad product.
-4. Gumroad: digital product, **pay what you want, minimum $14**, description
-   from `STORE.md`, files:
-   - `suite-bundle-1.0.0-linux-x86_64.tar.gz`
-   - `suite-bundle-1.0.0-source.tar.gz`
-5. Download the uploaded files once and repeat the install/verify/uninstall on
-   a clean user account.
-6. Publish `suite-control` on GitHub (it currently has no remote) or keep the
-   bundled source archive as the canonical source; the URLs in `SOURCE.txt`
-   should resolve.
-7. Tag the bundle: `git tag v1.0.0 && git push --tags`.
-8. Announce; link the free GitHub builds alongside the paid bundle.
-
-## Post-release
-
-- Keep 1.x updates free; rebuild the bundle from new pinned commits.
-- After any peer protocol bump, update `peerProtocol` and rebuild all five.
-- macOS: not in this bundle yet; the AU/clap-wrapper port is separate.
+1. Commit and tag every component repo and make sure its tests pass.
+2. Update `bundle.json` with the new component tags/commits and version.
+3. Run `./build-linux.sh` from a clean working tree (no
+   `SUITE_ALLOW_DIRTY`). It builds, tests, packages, and smoke-tests the
+   install/uninstall in a temporary `HOME`.
+4. Check `dist/SHA256SUMS`, `payload/manifest.json` and `SOURCE.txt`.
+5. Tag the bundle: `git tag v1.2.0 && git push --tags`.
+6. Upload `suite-bundle-<version>-linux-x86_64.tar.gz` and
+   `suite-bundle-<version>-source.tar.gz` to the GitHub release and the Gumroad
+   product, and update `STORE.md` copy.
+7. Verify the downloaded archive with `sha256sum -c` and `./install.sh --verify`.

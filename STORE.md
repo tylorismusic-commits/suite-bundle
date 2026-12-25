@@ -6,8 +6,9 @@
 
 ## Short description
 
-The whole Suite for Linux in one tested installer — the console, the channel
-strip, the compressor, the reverb and the EQ. GPL source included.
+The whole Suite for Linux in one tested installer — console mix bus, two
+channel strips, vocal strip and tuner, drum strip, mastering chain, compressor,
+reverb and EQ. GPL source included.
 
 ## Full description
 
@@ -17,12 +18,19 @@ strip, the compressor, the reverb and the EQ. GPL source included.
   limiter) plus an eight-strip remote surface, insert pages and optional OSC
   transport for REAPER.
 - **Suite Channel Plus** — the console channel strip the surface controls.
+- **Suite Channel Focus** — Focusrite-console-style channel strip with an
+  original four-band EQ, de-esser, gate and THD drive.
 - **Comp Suite** — 76-style FET and friends, with live gain reduction.
-- **Space Suite** — reverb and space.
-- **Common Sense EQ** — the 4-band EQ with a live response curve.
+- **Space Suite** — reverb, delay and modulation.
+- **Common Sense EQ** — the 8-band dynamic EQ with a live response curve.
+- **Vocal Suite** — ten-stage vocal strip.
+- **Tune Lab** — monophonic vocal tuner with live and manual modes.
+- **Drum Suite** — complete drum channel strip.
+- **Mastering Suite** — fixed-order mastering chain with loudness metering.
 
-All five are built from the same pinned commits, tested together, and installed
-with one script. Existing installations are backed up automatically.
+All ten are built from the same pinned commits, tested together, and installed
+with one script. REAPER users get embedded TCP/MCP UIs where supported.
+Existing installations are backed up automatically.
 
 **This is a convenience bundle, not a licence gate.** Every plug-in is
 GPL-3.0-or-later: the source and the individual repositories are public, and
@@ -31,22 +39,22 @@ work and saves you the build, version-matching and packaging.
 
 ### What you get
 
-- `suite-bundle-1.1.0-linux-x86_64.tar.gz` — installer + all five plug-ins
+- `suite-bundle-1.2.0-linux-x86_64.tar.gz` — installer + all ten plug-ins
   (LV2 and CLAP) + licences.
-- `suite-bundle-1.1.0-source.tar.gz` — complete corresponding source.
+- `suite-bundle-1.2.0-source.tar.gz` — complete corresponding source.
 
 ### Requirements
 
-- Linux x86_64, Cairo, FreeType, X11.
+- Linux x86_64, Cairo, FreeType, X11, and Rubber Band Library for Tune Lab.
 - CLAP host (REAPER, Bitwig, …) or LV2 host (REAPER, Ardour, …).
-- Suite Control and the inserts talk over the peer bus; install all five
+- Suite Control and the inserts talk over the peer bus; install the bundle
   together.
 
 ### Install
 
 ```sh
-tar xzf suite-bundle-1.1.0-linux-x86_64.tar.gz
-cd suite-bundle-1.0.0
+tar xzf suite-bundle-1.2.0-linux-x86_64.tar.gz
+cd suite-bundle-1.2.0
 ./install.sh
 ```
 

@@ -42,8 +42,9 @@ while IFS=$'\t' read -r id repo url ref; do
   else
     src="$DIST/src/$id"
     rm -rf "$src"
-    git clone --quiet "$url" "$src"
+    git clone --quiet --recurse-submodules "$url" "$src"
     git -C "$src" checkout --quiet "$ref"
+    git -C "$src" submodule update --init --recursive --quiet
   fi
   printf '%s\n' "$src" >"$DIST/.src-$id"
   echo "-- $id @ $(git -C "$src" rev-parse --short HEAD)"
@@ -167,12 +168,28 @@ test -f "$TMP/.lv2/suite.lv2/manifest.ttl"
 test -f "$TMP/.lv2/comp-suite.lv2/manifest.ttl"
 test -f "$TMP/.lv2/space-suite.lv2/manifest.ttl"
 test -f "$TMP/.lv2/common-sense-eq.lv2/manifest.ttl"
+test -f "$TMP/.lv2/vocal-suite.lv2/manifest.ttl"
+test -f "$TMP/.lv2/tune-lab.lv2/manifest.ttl"
+test -f "$TMP/.lv2/drum-suite.lv2/manifest.ttl"
+test -f "$TMP/.lv2/mastering-suite.lv2/manifest.ttl"
 test -x "$TMP/.clap/SuiteControl.clap"
-test -d "$TMP/.clap/SuiteControl.resources"
+test -x "$TMP/.clap/SuiteChannelPlus.clap"
+test -x "$TMP/.clap/SuiteChannelFocus.clap"
+test -d "$TMP/.clap/SuiteChannelFocus.resources"
+test -x "$TMP/.clap/CompSuite.clap"
+test -x "$TMP/.clap/SpaceSuite.clap"
+test -x "$TMP/.clap/CommonSenseEQ.clap"
+test -x "$TMP/.clap/VocalSuite.clap"
+test -x "$TMP/.clap/TuneLab.clap"
+test -x "$TMP/.clap/DrumSuite.clap"
+test -x "$TMP/.clap/MasteringSuite.clap"
 HOME="$TMP" "$STAGE/install.sh" --verify >/dev/null
 HOME="$TMP" "$STAGE/install.sh" --uninstall >/dev/null
 test ! -e "$TMP/.lv2/suite.lv2"
+test ! -e "$TMP/.lv2/mastering-suite.lv2"
 test ! -e "$TMP/.clap/SuiteControl.clap"
+test ! -e "$TMP/.clap/SuiteChannelFocus.clap"
+test ! -e "$TMP/.clap/MasteringSuite.clap"
 
 echo
 echo "ready:"

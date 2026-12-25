@@ -1,15 +1,15 @@
 {
   "name": "Suite Bundle",
-  "bundle": "1.1.0",
+  "bundle": "1.2.0",
   "peerProtocol": 6,
   "platform": "linux-x86_64",
   "components": [
     {
       "id": "suite-control",
-      "name": "Suite Control + Suite Channel Plus",
+      "name": "Suite Control + Suite Channel Plus + Suite Channel Focus",
       "repo": "../suite-control",
       "url": "https://github.com/tylorismusic-commits/suite-control.git",
-      "ref": "a7dd6847a56f081612267daa9dd70dacaf845bed",
+      "ref": "d88296052f88bd68edfa542ccca3acc4482366e2",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -21,7 +21,9 @@
         "build/clap/SuiteControl.clap",
         "build/clap/SuiteControl.resources",
         "build/clap/SuiteChannelPlus.clap",
-        "build/clap/SuiteChannelPlus.resources"
+        "build/clap/SuiteChannelPlus.resources",
+        "build/clap/SuiteChannelFocus.clap",
+        "build/clap/SuiteChannelFocus.resources"
       ]
     },
     {
@@ -29,7 +31,7 @@
       "name": "Comp Suite",
       "repo": "../comp-suite",
       "url": "https://github.com/tylorismusic-commits/comp-suite.git",
-      "ref": "0ba7616181a2958face42a6a0c789c90afe0ad0f",
+      "ref": "14c04e2da83971a55ecd6094e525c8101f58db0b",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -47,7 +49,7 @@
       "name": "Space Suite",
       "repo": "../space-suite",
       "url": "https://github.com/tylorismusic-commits/space-suite.git",
-      "ref": "2545b49c839ddf211c3b8bc67e444cb541e0593d",
+      "ref": "7295f3e4914efa3822e39cc2b1bc92a41d1f8f98",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -65,7 +67,7 @@
       "name": "Common Sense EQ",
       "repo": "../common-sense-eq",
       "url": "https://github.com/tylorismusic-commits/common-sense-eq.git",
-      "ref": "70f24f3f74d35c6786fffdcc70db8055fbb9d942",
+      "ref": "0443ac6e6f04b3162841934e190de1848f93f8c5",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -76,6 +78,78 @@
       "clap": [
         "build/clap/CommonSenseEQ.clap",
         "build/clap/CommonSenseEQ.resources"
+      ]
+    },
+    {
+      "id": "vocal-suite",
+      "name": "Vocal Suite",
+      "repo": "../vocal-suite",
+      "url": "https://github.com/tylorismusic-commits/vocal-suite.git",
+      "ref": "109a76c3c562df7bb73d26cbbdcbedb5b81d335e",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        {
+          "src": "build/lv2/vocal-suite.lv2",
+          "dst": "vocal-suite.lv2"
+        }
+      ],
+      "clap": [
+        "build/clap/VocalSuite.clap",
+        "build/clap/VocalSuite.resources"
+      ]
+    },
+    {
+      "id": "tune-lab",
+      "name": "Tune Lab",
+      "repo": "../tune-lab",
+      "url": "https://github.com/tylorismusic-commits/tune-lab.git",
+      "ref": "0d6a2f8684e9da9eaf1158b9a0d6af10dd748224",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        {
+          "src": "build/lv2/tune-lab.lv2",
+          "dst": "tune-lab.lv2"
+        }
+      ],
+      "clap": [
+        "build/clap/TuneLab.clap",
+        "build/clap/TuneLab.resources"
+      ]
+    },
+    {
+      "id": "drum-suite",
+      "name": "Drum Suite",
+      "repo": "../drum-suite",
+      "url": "https://github.com/tylorismusic-commits/drum-suite.git",
+      "ref": "17ece98118407445f01732073983a821d2086b16",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        {
+          "src": "build/lv2/drum-suite.lv2",
+          "dst": "drum-suite.lv2"
+        }
+      ],
+      "clap": [
+        "build/clap/DrumSuite.clap",
+        "build/clap/DrumSuite.resources"
+      ]
+    },
+    {
+      "id": "mastering-suite",
+      "name": "Mastering Suite",
+      "repo": "../mastering-suite",
+      "url": "https://github.com/tylorismusic-commits/mastering-suite.git",
+      "ref": "009bea6930d10f0b9078eb483bd01758b7f96722",
+      "license": "GPL-3.0-or-later",
+      "lv2": [
+        {
+          "src": "build/lv2/mastering-suite.lv2",
+          "dst": "mastering-suite.lv2"
+        }
+      ],
+      "clap": [
+        "build/clap/MasteringSuite.clap",
+        "build/clap/MasteringSuite.resources"
       ]
     }
   ]

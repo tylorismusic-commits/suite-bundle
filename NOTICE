@@ -1,8 +1,9 @@
 Suite Bundle — third-party notices
 ==================================
 
-The Suite plug-ins (Suite Control, Suite Channel Plus, Comp Suite, Space Suite,
-Common Sense EQ) are licensed GPL-3.0-or-later.  The full licence text is in
+The Suite plug-ins (Suite Control, Suite Channel Plus, Suite Channel Focus,
+Comp Suite, Space Suite, Common Sense EQ, Vocal Suite, Tune Lab, Drum Suite and
+Mastering Suite) are licensed GPL-3.0-or-later.  The full licence text is in
 LICENSES/GPL-3.0.txt, and the corresponding source is listed in SOURCE.txt and
 distributed with this bundle.
 
@@ -19,6 +20,9 @@ Bundled components and their licences:
 - CLAP headers — MIT.  Used at build time only; not redistributed.
 - LV2 headers — ISC.  Used at build time only; not redistributed.
 - X11 — MIT.  Linked dynamically from the system.
+- Rubber Band Library (`librubberband`) — GPL-2.0-or-later.  Linked dynamically
+  from the system by Tune Lab; not included in this bundle.  Its FFTW and
+  libsamplerate dependencies are also system libraries.
 
 No DRM, telemetry or licence server is included.  Buying the bundle supports
 the work; the source remains free under the GPL.
