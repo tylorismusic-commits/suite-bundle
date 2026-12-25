@@ -2,7 +2,7 @@
 
 The whole Suite for Linux, in one tested installer: **Suite Control**, **Suite
 Channel Plus**, **Suite Channel Focus**, **Comp Suite**, **Space Suite**,
-**Common Sense EQ**, **Vocal Suite**, **Tune Lab**, **Drum Suite** and
+**Common Sense EQ**, **EQ Suite**, **Vocal Suite**, **Tune Lab**, **Drum Suite** and
 **Mastering Suite** — matching versions, built from pinned commits and tested
 together.
 
@@ -39,6 +39,7 @@ The old split LV2 directories (`suite-control.lv2`,
 ~/.lv2/comp-suite.lv2            Comp Suite
 ~/.lv2/space-suite.lv2           Space Suite
 ~/.lv2/common-sense-eq.lv2       Common Sense EQ
+~/.lv2/eq-suite.lv2              EQ Suite
 ~/.lv2/vocal-suite.lv2           Vocal Suite
 ~/.lv2/tune-lab.lv2              Tune Lab
 ~/.lv2/drum-suite.lv2            Drum Suite
@@ -50,6 +51,7 @@ The old split LV2 directories (`suite-control.lv2`,
 ~/.clap/CompSuite.clap           + .resources
 ~/.clap/SpaceSuite.clap          + .resources
 ~/.clap/CommonSenseEQ.clap       + .resources
+~/.clap/EqSuite.clap             + .resources
 ~/.clap/VocalSuite.clap          + .resources
 ~/.clap/TuneLab.clap             + .resources
 ~/.clap/DrumSuite.clap           + .resources
