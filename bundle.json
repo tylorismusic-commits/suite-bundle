@@ -9,7 +9,7 @@
       "name": "Suite Control + Suite Channel Plus + Suite Channel Focus",
       "repo": "../suite-control",
       "url": "https://github.com/tylorismusic-commits/suite-control.git",
-      "ref": "064798ae9b4df479b174160c96817ea350c281f7",
+      "ref": "9d6805c832a27405085b2b26436b6b18fa0711b9",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -31,7 +31,7 @@
       "name": "Comp Suite",
       "repo": "../comp-suite",
       "url": "https://github.com/tylorismusic-commits/comp-suite.git",
-      "ref": "14c04e2da83971a55ecd6094e525c8101f58db0b",
+      "ref": "e0f0bfa65ee11b4583d94cf549091d9949afe5c9",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -49,7 +49,7 @@
       "name": "Space Suite",
       "repo": "../space-suite",
       "url": "https://github.com/tylorismusic-commits/space-suite.git",
-      "ref": "7295f3e4914efa3822e39cc2b1bc92a41d1f8f98",
+      "ref": "d4cbae64ed62e536ddbfd080ac31826586989fe7",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -67,7 +67,7 @@
       "name": "Common Sense EQ",
       "repo": "../common-sense-eq",
       "url": "https://github.com/tylorismusic-commits/common-sense-eq.git",
-      "ref": "0443ac6e6f04b3162841934e190de1848f93f8c5",
+      "ref": "1d013f73dcd3c020a0c896de335e84920cc758fd",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -85,7 +85,7 @@
       "name": "EQ Suite",
       "repo": "../eq-suite",
       "url": "https://github.com/tylorismusic-commits/eq-suite.git",
-      "ref": "947b1878726a6089aec044cecdff73db811e4e9c",
+      "ref": "93580c18a45c3efb9d407cdd5885b2af5fafcbd5",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
