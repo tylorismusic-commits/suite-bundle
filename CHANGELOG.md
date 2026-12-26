@@ -1,5 +1,24 @@
 # Changelog
 
+## 1.3.0 — 2026-12-26
+
+- Added **EQ Suite** to the bundle: Graphic 10, Passive Program (WDF passive
+  boost/cut), Suite console G/4K-style equalisers, Classic 3-Band, AIR EQ,
+  Console 4-Band, Stepped 3-Band and Parallel Passive, with live response
+  curves, presets and REAPER embedded strips.
+- Updated **Suite Control** (0.13.0+) and the Suite channel strips: remote
+  surface channel pages are metadata-driven for Suite Channel Plus, Suite
+  Channel Focus and Creative Channel Suite; model-mapped EQ/DYN summary views
+  pick band gains and hide per-channel IN/OUT meters in favour of controls;
+  insert picker is scoped by host track; channel strips and inserts publish
+  CLAP host track identity and refresh it periodically.
+- Updated **Comp Suite**, **Space Suite**, **Common Sense EQ** and **EQ Suite**
+  with the same host-track identity refresh so inserts stay scoped to the
+  selected strip's track in Suite Control.
+- Re-pinned all components to current commits; rebuilt and tested the full
+  bundle with the installer smoke test covering all eleven plug-ins.
+
+
 ## 1.2.0 — 2026-12-25
 
 - Added **Suite Channel Focus** to the Suite Control component, plus REAPER

@@ -23,12 +23,15 @@ reverb and EQ. GPL source included.
 - **Comp Suite** — 76-style FET and friends, with live gain reduction.
 - **Space Suite** — reverb, delay and modulation.
 - **Common Sense EQ** — the 8-band dynamic EQ with a live response curve.
+- **EQ Suite** — eight classic equaliser models (Graphic 10, Passive Program,
+  suite console EQs, 1073-style, AIR, 88R-style, stepped 3-band and parallel
+  passive) with live response curves.
 - **Vocal Suite** — ten-stage vocal strip.
 - **Tune Lab** — monophonic vocal tuner with live and manual modes.
 - **Drum Suite** — complete drum channel strip.
 - **Mastering Suite** — fixed-order mastering chain with loudness metering.
 
-All ten are built from the same pinned commits, tested together, and installed
+All eleven are built from the same pinned commits, tested together, and installed
 with one script. REAPER users get embedded TCP/MCP UIs where supported.
 Existing installations are backed up automatically.
 
@@ -39,9 +42,9 @@ work and saves you the build, version-matching and packaging.
 
 ### What you get
 
-- `suite-bundle-1.2.0-linux-x86_64.tar.gz` — installer + all ten plug-ins
+- `suite-bundle-1.3.0-linux-x86_64.tar.gz` — installer + all eleven plug-ins
   (LV2 and CLAP) + licences.
-- `suite-bundle-1.2.0-source.tar.gz` — complete corresponding source.
+- `suite-bundle-1.3.0-source.tar.gz` — complete corresponding source.
 
 ### Requirements
 
@@ -53,8 +56,8 @@ work and saves you the build, version-matching and packaging.
 ### Install
 
 ```sh
-tar xzf suite-bundle-1.2.0-linux-x86_64.tar.gz
-cd suite-bundle-1.2.0
+tar xzf suite-bundle-1.3.0-linux-x86_64.tar.gz
+cd suite-bundle-1.3.0
 ./install.sh
 ```
 

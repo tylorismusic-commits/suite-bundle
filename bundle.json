@@ -9,7 +9,7 @@
       "name": "Suite Control + Suite Channel Plus + Suite Channel Focus",
       "repo": "../suite-control",
       "url": "https://github.com/tylorismusic-commits/suite-control.git",
-      "ref": "9d6805c832a27405085b2b26436b6b18fa0711b9",
+      "ref": "357de70c9ccf6fbabbd7673c71461e98904350e8",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -31,7 +31,7 @@
       "name": "Comp Suite",
       "repo": "../comp-suite",
       "url": "https://github.com/tylorismusic-commits/comp-suite.git",
-      "ref": "e0f0bfa65ee11b4583d94cf549091d9949afe5c9",
+      "ref": "0f0535a451b0c66e0d67310cf1d3c04fab545753",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -49,7 +49,7 @@
       "name": "Space Suite",
       "repo": "../space-suite",
       "url": "https://github.com/tylorismusic-commits/space-suite.git",
-      "ref": "d4cbae64ed62e536ddbfd080ac31826586989fe7",
+      "ref": "668e7083cda86e09755a82aa464b1341a50328a6",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -67,7 +67,7 @@
       "name": "Common Sense EQ",
       "repo": "../common-sense-eq",
       "url": "https://github.com/tylorismusic-commits/common-sense-eq.git",
-      "ref": "1d013f73dcd3c020a0c896de335e84920cc758fd",
+      "ref": "117a30bf2667a33f44bfc64aae384b150803c4ce",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -85,7 +85,7 @@
       "name": "EQ Suite",
       "repo": "../eq-suite",
       "url": "https://github.com/tylorismusic-commits/eq-suite.git",
-      "ref": "93580c18a45c3efb9d407cdd5885b2af5fafcbd5",
+      "ref": "1042483edce19727e30c9477b38c4b750800f918",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -103,7 +103,7 @@
       "name": "Vocal Suite",
       "repo": "../vocal-suite",
       "url": "https://github.com/tylorismusic-commits/vocal-suite.git",
-      "ref": "109a76c3c562df7bb73d26cbbdcbedb5b81d335e",
+      "ref": "0603a9bb7cc931b19dd916eb65fad73628ffccb8",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -121,7 +121,7 @@
       "name": "Tune Lab",
       "repo": "../tune-lab",
       "url": "https://github.com/tylorismusic-commits/tune-lab.git",
-      "ref": "0d6a2f8684e9da9eaf1158b9a0d6af10dd748224",
+      "ref": "c7a31339e9aaab27fd78ad4f151cfa188811974b",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -139,7 +139,7 @@
       "name": "Drum Suite",
       "repo": "../drum-suite",
       "url": "https://github.com/tylorismusic-commits/drum-suite.git",
-      "ref": "17ece98118407445f01732073983a821d2086b16",
+      "ref": "2d075d094a9f08ec935e6f623a615638183a2439",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
@@ -157,7 +157,7 @@
       "name": "Mastering Suite",
       "repo": "../mastering-suite",
       "url": "https://github.com/tylorismusic-commits/mastering-suite.git",
-      "ref": "009bea6930d10f0b9078eb483bd01758b7f96722",
+      "ref": "9a50fa562e47b8d2b755bf0dc8a92437b33157c2",
       "license": "GPL-3.0-or-later",
       "lv2": [
         {
